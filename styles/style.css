@@ -65,7 +65,7 @@ h3 { font-size: clamp(1.18rem, 2vw, 1.48rem); letter-spacing: -.025em; }
 .button span { margin-left: .5rem; }
 .text-link { font-weight: 650; }
 .portrait { overflow: hidden; background: var(--green); color: white; border-radius: .55rem; }
-.portrait img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; filter: grayscale(1); }
+.portrait img { display: block; width: 100%; height: auto; aspect-ratio: 1; object-fit: cover; }
 .portrait figcaption { display: grid; padding: .85rem 1.15rem 1.05rem; }
 .portrait strong { font-size: 1.14rem; }
 .portrait figcaption span { color: var(--pale); font-size: .88rem; }
