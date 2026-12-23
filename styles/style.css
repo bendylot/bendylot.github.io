@@ -177,7 +177,6 @@ h3 { font-size: clamp(1.18rem, 2vw, 1.48rem); letter-spacing: -.025em; }
 .career-role--current .career-milestones > li::before { background: var(--accent); }
 .career-milestones > li.career-highlight { margin-block: .35rem .3rem; padding: clamp(1rem, 2.2vw, 1.35rem); border: 1px solid rgba(220, 245, 140, .3); border-radius: .8rem; background: rgba(220, 245, 140, .055); color: #dfe9db; }
 .career-milestones > li.career-highlight::before { content: none; }
-.career-milestones > li.career-highlight + li { border-block-start-color: transparent; }
 .career-highlight-label { display: flex; flex-wrap: wrap; align-items: center; gap: .25rem .55rem; margin-bottom: .65rem; color: var(--accent); font-family: var(--mono); font-size: .66rem; font-weight: 700; letter-spacing: .075em; }
 .career-highlight-label::before { flex: none; inline-size: .42rem; block-size: .42rem; border-radius: 50%; background: currentColor; box-shadow: 0 0 0 .2rem rgba(220, 245, 140, .14); content: ""; }
 .career-highlight h4 { margin: 0; color: #fff; font-size: clamp(1.35rem, 2.2vw, 1.65rem); font-weight: 750; letter-spacing: -.025em; line-height: 1.12; text-wrap: balance; }
