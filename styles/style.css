@@ -71,9 +71,49 @@ h3 { font-size: clamp(1.18rem, 2vw, 1.48rem); letter-spacing: -.025em; }
 .portrait figcaption span { color: var(--pale); font-size: .88rem; }
 
 #experience { border-top: 1px solid var(--line); }
-.experience-list, .stack { margin-top: 1.65rem; border-top: 1px solid var(--line); }
-.experience-list article, .stack div { display: grid; grid-template-columns: minmax(0, .4fr) minmax(0, 1fr); gap: .75rem 2rem; padding-block: 1.25rem; border-bottom: 1px solid var(--line); }
-.experience-list p, .stack dd { max-width: 49rem; color: var(--muted); }
+.experience-intro { max-width: 45rem; margin-top: 1rem; color: var(--muted); }
+.career-timeline {
+  --rail: 2rem;
+  position: relative;
+  display: grid;
+  gap: 2rem;
+  max-width: 48rem;
+  margin: 2rem 0 0;
+  padding: 0 0 0 var(--rail);
+  list-style: none;
+}
+.career-timeline::before {
+  position: absolute;
+  inset: .55rem auto .65rem .45rem;
+  width: 1px;
+  background: #9aaa97;
+  content: "";
+}
+.career-role, .career-milestones li { position: relative; }
+.career-role::before, .career-milestones li::before {
+  position: absolute;
+  left: calc(.45rem - var(--rail));
+  top: .55rem;
+  transform: translate(-50%, -50%);
+  border-radius: 50%;
+  background: var(--green);
+  content: "";
+}
+.career-role::before { width: .85rem; height: .85rem; }
+.career-date { font-size: .86rem; font-weight: 650; color: var(--muted); }
+.career-role h3 { margin: .25rem 0; }
+.career-position { color: var(--muted); }
+.career-milestones { display: grid; gap: .52rem; margin: .8rem 0 0; padding: 0; list-style: none; }
+.career-milestones li { color: var(--muted); }
+.career-milestones li::before {
+  top: .75em;
+  width: .43rem;
+  height: .43rem;
+  background: #53743c;
+}
+.stack { margin-top: 1.65rem; border-top: 1px solid var(--line); }
+.stack div { display: grid; grid-template-columns: minmax(0, .4fr) minmax(0, 1fr); gap: .75rem 2rem; padding-block: 1.25rem; border-bottom: 1px solid var(--line); }
+.stack dd { max-width: 49rem; color: var(--muted); }
 .work-section { background: var(--green); color: white; }
 .section-lead { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: end; gap: 1rem; margin-bottom: 1.6rem; }
 .section-lead p { margin-top: .65rem; color: var(--pale); }
@@ -95,7 +135,7 @@ h3 { font-size: clamp(1.18rem, 2vw, 1.48rem); letter-spacing: -.025em; }
   .hero { grid-template-columns: minmax(0, 1fr); }
   .portrait { max-width: 19rem; }
   .site-header > nav:not(.languages) { order: 3; width: 100%; }
-  .experience-list article, .stack div { grid-template-columns: minmax(0, 1fr); }
+  .stack div { grid-template-columns: minmax(0, 1fr); }
 }
 
 @media (max-width: 34rem) {
